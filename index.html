@@ -29,7 +29,9 @@
         }
         .card {
             background-color: white;
-            width: 320px;
+            width: 75%;
+            /* width: 320px; */
+            max-width: 320px;
             padding: 20px;
             border-radius: 12px;
             text-align: center;
@@ -63,6 +65,17 @@
         #statusText {
             margin-top: 15px;
             color: #2563eb;
+        }
+        @media (max-width: 425px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.2rem;
+            }
+            p {
+                font-size: 0.9rem;
+            }
         }
     </style>
 </head>
